@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projetos Sociais – Capoeira Negaça</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<script>
+  document.addEventListener("scroll", () => {
+    const h = document.documentElement;
+    h.style.setProperty(
+      "--scroll",
+      `${(h.scrollTop / (h.scrollHeight - h.clientHeight)) * 100}%`
+    );
+  });
+</script>
+
+
+<body>
+
+<header>
+  <h1>Capoeira Negaça</h1>
+  <nav>
+  <a href="index.html">Home</a>
+  <a href="sobre.html">Sobre</a>
+  <a href="projetos.html" class="active">Projetos</a>
+  <a href="eventos.html">Eventos</a>
+  <a href="contato.html">Contato</a>
+</nav>
+
+
+</header>
+
+<main>
+  <section>
+    <h2>Projetos Sociais</h2>
+
+    <p>
+      O projeto EDUCARTE desenvolve e divulga projetos sociais que utilizam a capoeira
+      como ferramenta de educação, inclusão social e fortalecimento cultural nas escolas e comunidades.
+      Nossas ações alcançam crianças, jovens e adultos, promovendo valores como
+      respeito, disciplina, identidade e pertencimento. Temos como um dos mais 
+      famosos projetos, o projeto de capoeira no bairro Henrrique jorge, onde acolhemos e ensinamos 
+      as mais diversas personalidades, da criança ao idoso.
+    </p>
+
+    <p>
+      Abaixo estão alguns dos projetos que fazem parte da nossa rede e que são
+      atualizados dinamicamente através do nosso sistema.
+    </p>
+
+    <!-- Conteúdo dinâmico vindo da API -->
+    <div id="listaProjetos" aria-live="polite"></div>
+
+    <article>
+      <h3>Impacto Social da Capoeira</h3>
+
+      <p>
+        Os projetos sociais de capoeira vão além da prática corporal. Eles atuam
+        diretamente na prevenção da evasão escolar, no fortalecimento da autoestima
+        e na construção de vínculos comunitários, especialmente em territórios
+        vulneráveis.
+      </p>
+
+      <p>
+        Através da roda, do toque do berimbau e da convivência coletiva, os participantes
+        desenvolvem consciência corporal, senso crítico e respeito às tradições.
+      </p>
+    </article>
+
+    <figure>
+      <img
+        src="https://scontent.fssa32-1.fna.fbcdn.net/v/t39.30808-6/556020471_24691740157182799_2480091884075148781_n.jpg?_nc_cat=102&ccb=1-7&_nc_sid=833d8c&_nc_ohc=_JVw1CkodVUQ7kNvwE2eYry&_nc_oc=AdkX1LNDcTLP6u-MrvLXvjWI42HQKQnC65Ze6l_aIZCu8-imeXlMPDpjS-D0MXfk6SA&_nc_zt=23&_nc_ht=scontent.fssa32-1.fna&_nc_gid=kbNdWiSzVJaHIZNna7HW5g&oh=00_AfoIqZ2u4_KzP5c4Avdk-eBm7THDjKW2fr0q4IVhSFSzHg&oe=696D54CF"
+        alt="Projeto social de capoeira com crianças em espaço comunitário"
+      >
+      <figcaption>Capoeira como ferramenta de transformação social</figcaption>
+    </figure>
+
+    <figure>
+      <img
+        src="https://scontent.fssa32-1.fna.fbcdn.net/v/t39.30808-6/503154365_9906007289515996_4277245193754210301_n.jpg?_nc_cat=108&ccb=1-7&_nc_sid=833d8c&_nc_ohc=ZjAZiTk75LkQ7kNvwGXF_28&_nc_oc=AdkKzLZZ5piYzy2JjL5udOgNa33UW3qzoPQQAsXzj0X8WRpVUIH8zS71uh6WCT7Cue0&_nc_zt=23&_nc_ht=scontent.fssa32-1.fna&_nc_gid=q_VClm0AETBzq21nCprSAQ&oh=00_AfrNY2VpVBeJdbn0HBBxlZysjGGwdl5tTdg1thAJ9qVszQ&oe=696D6EC0"
+        alt="Roda de capoeira realizada por projeto social"
+      >
+      <figcaption>Inclusão, cultura e educação através da capoeira</figcaption>
+    </figure>
+
+  </section>
+</main>
+
+<footer>
+  <p>© 2026 – Projeto Capoeira Negaça</p>
+</footer>
+
+<!-- JavaScript que consome a API -->
+<script src="js/projetos.js"></script>
+
+</body>
+</html>

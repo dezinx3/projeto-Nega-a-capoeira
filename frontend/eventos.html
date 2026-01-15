@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Eventos – Capoeira Negaça</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<script>
+  document.addEventListener("scroll", () => {
+    const h = document.documentElement;
+    h.style.setProperty(
+      "--scroll",
+      `${(h.scrollTop / (h.scrollHeight - h.clientHeight)) * 100}%`
+    );
+  });
+</script>
+
+<body>
+
+<header>
+  <h1>Capoeira Negaça, graduações e batizados</h1>
+  <nav>
+  <a href="index.html">Home</a>
+  <a href="sobre.html">Sobre</a>
+  <a href="projetos.html">Projetos</a>
+  <a href="eventos.html" class="active">Eventos</a>
+  <a href="contato.html">Contato</a>
+</nav>
+
+
+</header>
+
+<main>
+  <section>
+    <h2>Eventos e Rodas Culturais</h2>
+
+    <p>
+      Os eventos divulgados pelo grupo representam momentos de encontro,
+      celebração e fortalecimento da cultura capoeirista. Batizados, rodas abertas,
+      oficinas e encontros culturais fazem parte da nossa agenda.
+    </p>
+
+    <p>
+      Todas as informações abaixo são carregadas dinamicamente por meio da nossa
+      API, garantindo atualização e organização dos dados.
+    </p>
+
+    <!-- Conteúdo dinâmico vindo da API -->
+    <div id="listaEventos" aria-live="polite"></div>
+
+    <article>
+      <h3>A Importância dos Eventos de Capoeira</h3>
+
+      <p>
+        Os eventos de capoeira desempenham um papel fundamental na transmissão
+        de saberes entre gerações. Eles promovem a troca de experiências entre
+        mestres, professores e alunos, fortalecendo os laços comunitários.
+      </p>
+
+      <p>
+        Além disso, os eventos ajudam a preservar tradições, músicas e rituais,
+        mantendo viva a essência da capoeira enquanto ela se adapta aos novos
+        tempos.
+      </p>
+    </article>
+
+    <figure>
+      <img
+        src="https://scontent.fssa32-1.fna.fbcdn.net/v/t39.30808-6/503252835_9906007589515966_7834736506764752253_n.jpg?_nc_cat=106&ccb=1-7&_nc_sid=833d8c&_nc_ohc=CRSB3Nzz7JEQ7kNvwHpCatj&_nc_oc=Adn8AhUwlCDSfjPrdW7i9S15DE_XHy8A4QkMy2rfhuWVufhBqY13gwb97g8aQQyvqLs&_nc_zt=23&_nc_ht=scontent.fssa32-1.fna&_nc_gid=2P7pz1oz4-YP7U2DTzodZQ&oh=00_AfqiqzUpjnrNynM97DDb8vyPRPkK2nwbl4nxvepNSmIh3A&oe=696D3CDE"
+        alt="Batizado de capoeira com alunos e mestres"
+      >
+      <figcaption>Batizado: rito de passagem na capoeira</figcaption>
+    </figure>
+
+    <figure>
+      <img
+        src="https://scontent.fssa32-1.fna.fbcdn.net/v/t39.30808-6/503252805_9906007526182639_3441911379270523431_n.jpg?_nc_cat=107&ccb=1-7&_nc_sid=833d8c&_nc_ohc=zmgVi_Bs-aAQ7kNvwE8M7EH&_nc_oc=AdlvHfjjKuntVjKav3R_VSoV0IdvX2dGYevO5D1IDimUpgPZAiLWRG8EOH3QG5-iDBQ&_nc_zt=23&_nc_ht=scontent.fssa32-1.fna&_nc_gid=-1ZLTG5hdQu0sowimuheKA&oh=00_Afq8jFgxsJO_aq2awMqANO-727Hw6u1QI32bcQ-Kd9Jj-w&oe=696D3E3F"
+        alt="Roda de capoeira aberta ao público em praça"
+      >
+      <figcaption>Roda cultural aberta à comunidade</figcaption>
+    </figure>
+
+  </section>
+</main>
+
+<footer>
+  <p>© 2026 – Projeto Capoeira Negaça</p>
+</footer>
+
+<!-- JavaScript que consome a API -->
+<script src="js/eventos.js"></script>
+
+</body>
+</html>
